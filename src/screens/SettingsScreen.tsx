@@ -107,10 +107,12 @@ export function SettingsScreen({ toast }: { toast: (msg: string) => void }) {
           <ol className="steps">
             <li>Open this page in <b>Safari</b>.</li>
             <li>
-              Tap the <b>Share</b> button (square with arrow).
+              Tap <b>•••</b> at the bottom right next to the address bar, then <b>Share</b>. (Older iOS: the Share
+              button, a square with an arrow, sits right in the bottom toolbar.)
             </li>
             <li>
-              Tap <b>Add to Home Screen</b>, then <b>Add</b>.
+              Scroll down and tap <b>Add to Home Screen</b> (it may be under <b>View More</b>). Keep <b>Open as Web
+              App</b> on, then tap <b>Add</b>.
             </li>
             <li>Open Gut Log from your home screen from now on — it works offline.</li>
           </ol>
