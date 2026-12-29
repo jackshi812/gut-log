@@ -45,6 +45,7 @@ export const CONTEXT_TAGS: TagDef[] = [
   { id: 'empty-stomach', label: 'Empty stomach', group: 'context' },
   { id: 'large-fast', label: 'Large amount / fast', group: 'context' },
   { id: 'eating-out', label: 'Eating out / takeout', group: 'context' },
+  { id: 'not-hot', label: 'Not hot / lukewarm', group: 'context' },
   { id: 'late-night', label: 'Late night', group: 'context' },
 ]
 
